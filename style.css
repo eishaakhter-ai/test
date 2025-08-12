@@ -1,0 +1,42 @@
+.box_1{
+    background-color: blueviolet;
+    height: 100px;
+    width:100px ;
+    position: relative;
+    padding: 20px;
+    margin: 40px;
+    top: 40px;
+    left: 70px;
+
+}
+.box_2{
+    background-color: pink;
+    height: 100px;
+    width:100px ;
+    position: absolute;
+    padding: 20px;
+    margin: 40px;
+    bottom: 80px;
+    right: 80px;
+}
+.box_3{
+    background-color:blue;
+    height: 100px;
+    width:100px ;
+    position: sticky;
+    padding: 90px;
+    bottom: 90px;
+    left: 30px;
+
+
+
+}
+.box_4{
+    background-color: red;
+    height: 100px;
+    width:100px ;
+    position: fixed;
+    padding: 20px;
+    margin: 40px;
+    
+}
